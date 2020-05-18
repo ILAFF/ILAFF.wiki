@@ -5,8 +5,8 @@ The structure of an analysis in ILAFF is:
   * Chroma
   * Cola
   * Other frameworks?
-* This produces a [Correlator](correlator) object
-* Subsample the [Correlator](correlator) object, producing
+* This produces a [Correlator](Correlator) object
+* Subsample the [Correlator](Correlator) object, producing
   * [Jackknife](Value) object
   * [Bootstrap](Value) object
 * Construct or select a [Model](Model)
