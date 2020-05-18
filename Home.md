@@ -9,7 +9,7 @@ The structure of an analysis in ILAFF is:
 * Subsample the [Correlator](Correlator) object, producing
   * [Jackknife](Value) object
   * [Bootstrap](Value) object
-* Perform numerical manipulation of data (multiply by numerical factors, take ratios, numerically integrate etc)
+* Perform numerical manipulation of data in [Correlator] (Correlator) object (multiply by numerical factors, take ratios, numerically integrate etc)
 * Construct or select a [Model](Model)
 * Perform a correlated or uncorrelated fit, returning a [Fit](Fit) object
   * May use a [custom fit](Custom-Fit)
