@@ -1,6 +1,7 @@
 The structure of an analysis in ILAFF is:
 
 * Read in [configuration file](Configuration-File)
+  * (Noting that functions can alternatively be called from a script as well)
 * Ingest data from
   * Chroma
   * Cola
