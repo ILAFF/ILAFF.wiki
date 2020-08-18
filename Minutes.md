@@ -34,3 +34,28 @@
   * What do we want the 'class' structure for analysis look like?
       * i.e. Where and when do we calculate and store jackknifes? Separate classes as suggested by measurementJack's existence or otherwise.
 ***
+
+## 18/08/2020
+* Note Taker [Ryan](https://github.com/RJaBi)
+* Discussed the numpy changes referenced in [Issue 22](https://github.com/ILAFF/ILAFF/issues/22), [Issue 17](https://github.com/ILAFF/ILAFF/issues/17)
+  * Finn is making good progress on this
+  * Needs documentation
+* Discussed measurement/correlator class
+  * How do we handle i.e. multiple independent variables for (single) dependent variable
+  * Notation on what we call stuff in this class.
+  * Decided, yes single dependent variable
+  * Mapping of some description for the independent variable
+     * Dictionary? Broadcast?
+  * How do we get this to play nicely with a symbolic algebra fitter?
+     * Do a separate wrapper class with predefined variables such as time, enabling a time fit
+     * Prewrapped (simpler) version of the interface to provide a simpler interface -i.e. correlator object (wrapper on measurement object)
+  * Want the jackknife/mean to be functions/method - which are pure, i.e. give new object
+* **Really key to have a simple layer - i.e. load correlator, take effective mass, plot - in few, easy to understand lines.**
+* But also want to enable people to do the complicated, multi-dimensional fits, etc - i.e. use measurement object?
+
+* How is the symbolic algebra/automatic diff. going to work? Strings.
+  * Python shenanigans.
+* Plotting wrappers - around i.e. the correlator - but think about this later.
+* Keen on using the [resample](https://github.com/resample-project/resample) package - Don't rewrite yet another jackknifing function
+  * Need to have a look at how this package once they do the 1.0.0 update
+***
