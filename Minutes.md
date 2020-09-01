@@ -59,3 +59,19 @@
 * Keen on using the [resample](https://github.com/resample-project/resample) package - Don't rewrite yet another jackknifing function
   * Need to have a look at how this package once they do the 1.0.0 update
 ***
+***
+
+## 01/09/20
+* Note Taker [Ryan](https://github.com/RJaBi)
+* Mostly discussed how resample works and got a numpy array of jackknife means from their generator object
+* Ryan showed his extremely work in progress measurement class.
+* Ryan to get jackknife errors working on his branch (measurementJack)
+* Rob to look at measurementJack, have a look at bootstrap
+* Finn is keen to get numpy-integration branch into master
+  * Needs more test cases for all of them - 1 for each method at least - Everyone should have a go at this. - Particularly Rob
+  * A couple more methods to be added - 1 is einsum (einstein notation matrix operations), 2) 'blocks'
+  * Missing methods from standard np ndarray - i.e. array.shape rather than np.shape(array)
+  * Docs
+* Finn wants ergonomic fitting - we should define this by example
+  * Arbitrary functions with an arbitrary cost
+  * Simple to do simple things.
