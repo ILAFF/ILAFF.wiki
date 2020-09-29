@@ -59,7 +59,6 @@
 * Keen on using the [resample](https://github.com/resample-project/resample) package - Don't rewrite yet another jackknifing function
   * Need to have a look at how this package once they do the 1.0.0 update
 ***
-***
 
 ## 01/09/20
 * Note Taker [Ryan](https://github.com/RJaBi)
@@ -75,3 +74,20 @@
 * Finn wants ergonomic fitting - we should define this by example
   * Arbitrary functions with an arbitrary cost
   * Simple to do simple things.
+
+***
+
+## 29/09/20
+* Note Taker [Ryan](https://github.com/RJaBi)
+* Discussed the tests for Quantity/Units. Rob is making good progress
+* Complex numbers are allowed to be dimensionfull
+* Discussing feature/fitting - xarray
+  * How does it do fitting.
+  * Lambda functions of i.e. ratios of correlators - also could pre-process the ratio into the Dataset
+  * xarray tries really hard to strip units of 'coords'. This is undesired behaviour. Think behaving correctly but causes coords to behave differently than the other axes.
+    * Unknown how bad of an effect this will have long time.
+  * Currently can't have different units for things on multiple ensembles
+    * Solution for now is to just make them all same lattice unit - or convert physical
+    * Later solution may be to re-implement Dataset
+  * Use mask on Dataset to select time window using xarray API -> isel? or indexing with dictionary as key
+* Need to work on documentation
